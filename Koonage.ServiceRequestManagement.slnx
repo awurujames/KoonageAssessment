@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Koonage.Api.Tests/Koonage.Api.Tests.csproj" />
+  <Project Path="Koonage.Api/Koonage.Api.csproj" />
+</Solution>
