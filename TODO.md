@@ -2,7 +2,7 @@
 
 ## Completed
 
-- [x] Created a standalone solution separate from `EnerDeFiInterviewAssessment1`.
+- [x] Created a standalone solution
 - [x] Added ASP.NET Core API and xUnit test projects.
 - [x] Added Customer, SupportAdmin, and Admin roles.
 - [x] Added JWT login and customer registration flow.
